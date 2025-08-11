@@ -1,0 +1,24 @@
+server:
+  port: 8082
+mysql:
+  username: root
+  password:
+  host: localhost
+  port: 3306
+  dbname: test
+  maxIdleConns: 10
+  maxOpenConns: 100
+  connMaxLifetime: 3600
+log:
+  log_level:  debug
+  file_log_name:  "./storages/logs/dev.xxx.log"
+  max_size: 500
+  max_backups: 3
+  max_age:     28
+  compress:   true
+redis:
+  host: localhost
+  port: 6379
+  password:
+  db: 0
+  poolSize: 10
